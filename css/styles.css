@@ -1,0 +1,318 @@
+/*
+ * Mio Huynh — portfolio styles
+ * Built on Bootstrap 5.3 (loaded from CDN in each page's <head>).
+ * Layout originally based on Start Bootstrap "Personal" (MIT license).
+ *
+ * HOW TO CHANGE THE LOOK
+ *  - Colours live in the :root block below. Change a hex value once and
+ *    every button, tile and link using it updates.
+ *  - Button colours: add class btn-cyan / btn-amber / btn-green / btn-violet / btn-coral
+ *    to any <a class="btn ..."> or <button class="btn ...">.
+ */
+
+:root,
+[data-bs-theme="dark"] {
+  /* Base palette */
+  --bg: #0e1013;          /* page background */
+  --surface: #171a1f;     /* cards, panels */
+  --surface-2: #1f232a;   /* raised elements, table stripes */
+  --line: #2a2f37;        /* borders */
+  --text: #e9ebef;
+  --muted: #9ba3af;
+
+  /* Accent palette (the "colourful buttons") */
+  --cyan: #2ad4e5;
+  --amber: #ffb53d;
+  --green: #5ee38a;
+  --violet: #a98bff;
+  --coral: #ff7d8c;
+  --ink: #0e1013;         /* text colour on top of bright accents */
+
+  /* Hook our palette into Bootstrap's own variables */
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--text);
+  --bs-secondary-color: var(--muted);
+  --bs-border-color: var(--line);
+  --bs-link-color: var(--cyan);
+  --bs-link-color-rgb: 42, 212, 229;
+  --bs-link-hover-color: #7fe7f1;
+  --bs-link-hover-color-rgb: 127, 231, 241;
+  --bs-body-font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-body-line-height: 1.6;
+  --bs-focus-ring-color: rgba(42, 212, 229, 0.45);
+
+  --font-display: "Bricolage Grotesque", "IBM Plex Sans", system-ui, sans-serif;
+  --nav-height: 72px;
+}
+
+/* ---------- Jump, don't slide ----------
+   Bootstrap turns on smooth scrolling by default. We switch it off so
+   nav links and in-page links jump straight to their target. */
+html,
+:root {
+  scroll-behavior: auto !important;
+}
+/* Stop the sticky navbar from covering a heading you jumped to */
+[id] {
+  scroll-margin-top: calc(var(--nav-height) + 16px);
+}
+
+body {
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+h1, h2, h3, .display-font {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 1.02; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); line-height: 1.15; }
+h3 { font-size: 1.25rem; line-height: 1.3; }
+
+.lead { color: var(--text); font-weight: 400; max-width: 38rem; }
+.measure { max-width: 42rem; }
+.text-muted, .text-body-secondary { color: var(--muted) !important; }
+
+a { text-underline-offset: 3px; }
+
+:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Navbar ---------- */
+.site-nav {
+  background: rgba(14, 16, 19, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  min-height: var(--nav-height);
+}
+.site-nav .navbar-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.brand-mark {
+  display: grid;
+  grid-template-columns: repeat(2, 9px);
+  gap: 3px;
+}
+.brand-mark span { width: 9px; height: 9px; border-radius: 2px; }
+.brand-mark span:nth-child(1) { background: var(--cyan); }
+.brand-mark span:nth-child(2) { background: var(--amber); }
+.brand-mark span:nth-child(3) { background: var(--green); }
+.brand-mark span:nth-child(4) { background: var(--violet); }
+
+.site-nav .nav-link {
+  color: var(--muted);
+  font-weight: 500;
+  padding: 0.4rem 0.85rem !important;
+  border-radius: 999px;
+}
+.site-nav .nav-link:hover { color: var(--text); }
+.site-nav .nav-link.active,
+.site-nav .nav-link[aria-current="page"] {
+  color: var(--ink);
+  background: var(--text);
+}
+
+/* ---------- Colourful buttons ---------- */
+.btn {
+  --bs-btn-font-weight: 600;
+  --bs-btn-padding-x: 1.25rem;
+  --bs-btn-padding-y: 0.7rem;
+  --bs-btn-border-radius: 12px;
+  --bs-btn-border-width: 0;
+}
+.btn-lg { --bs-btn-padding-x: 1.6rem; --bs-btn-padding-y: 0.85rem; --bs-btn-font-size: 1.02rem; }
+
+.btn-cyan, .btn-amber, .btn-green, .btn-violet, .btn-coral {
+  --bs-btn-color: var(--ink);
+  --bs-btn-hover-color: var(--ink);
+  --bs-btn-active-color: var(--ink);
+  --bs-btn-focus-shadow-rgb: 42, 212, 229;
+}
+.btn-cyan   { --bs-btn-bg: var(--cyan);   --bs-btn-hover-bg: #6fe3ee; --bs-btn-active-bg: #1fb7c6; }
+.btn-amber  { --bs-btn-bg: var(--amber);  --bs-btn-hover-bg: #ffc970; --bs-btn-active-bg: #e79b20; }
+.btn-green  { --bs-btn-bg: var(--green);  --bs-btn-hover-bg: #8aecaa; --bs-btn-active-bg: #3fc96f; }
+.btn-violet { --bs-btn-bg: var(--violet); --bs-btn-hover-bg: #c2adff; --bs-btn-active-bg: #8c6bf0; }
+.btn-coral  { --bs-btn-bg: var(--coral);  --bs-btn-hover-bg: #ffa3ae; --bs-btn-active-bg: #f05d6f; }
+
+.btn-ghost {
+  --bs-btn-color: var(--text);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-width: 1px;
+  --bs-btn-border-color: var(--line);
+  --bs-btn-hover-color: var(--text);
+  --bs-btn-hover-bg: var(--surface-2);
+  --bs-btn-hover-border-color: var(--muted);
+}
+
+/* ---------- Hero ---------- */
+.hero { padding: 5rem 0 4rem; }
+.hero-sub { color: var(--muted); }
+
+/* The floorplan: each coloured block is a project */
+.floorplan {
+  position: relative;
+  padding: 22px;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle, #2a2f37 1.2px, transparent 1.6px) 0 0 / 14px 14px,
+    var(--surface);
+  border: 1px solid var(--line);
+}
+/* "pad ring" — small squares around the die edge */
+.floorplan::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 12px;
+  border: 4px dotted #3a404a;
+  pointer-events: none;
+}
+.floorplan-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 74px;
+  gap: 8px;
+  grid-template-areas:
+    "axi  axi  axi  sram sram sram"
+    "axi  axi  axi  sram sram sram"
+    "mips mips booth booth fp  fp"
+    "mips mips booth booth fp  fp"
+    "gase gase gase pass pass pass";
+}
+.block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.7rem 0.8rem;
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: filter 0.15s ease;
+}
+.block:hover, .block:focus-visible { color: var(--ink); filter: brightness(1.12); }
+.block small { font-weight: 500; opacity: 0.75; font-size: 0.78rem; }
+.block-axi   { grid-area: axi;   background: var(--cyan); }
+.block-sram  { grid-area: sram;  background: var(--violet); }
+.block-mips  { grid-area: mips;  background: var(--green); }
+.block-booth { grid-area: booth; background: var(--amber); }
+.block-fp    { grid-area: fp;    background: var(--coral); }
+.block-gase  { grid-area: gase;  background: #3b4250; color: var(--text); }
+.block-pass  { grid-area: pass;  background: #3b4250; color: var(--text); }
+.block-gase:hover, .block-pass:hover { color: var(--text); }
+.floorplan-caption { color: var(--muted); font-size: 0.9rem; margin-top: 0.9rem; }
+
+@media (max-width: 575.98px) {
+  .floorplan-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: minmax(88px, auto);
+    grid-template-areas:
+      "axi   sram"
+      "mips  booth"
+      "fp    gase"
+      "pass  pass";
+  }
+}
+
+/* ---------- Sections & panels ---------- */
+.section { padding: 4.5rem 0; border-top: 1px solid var(--line); }
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+.panel + .panel { margin-top: 1.25rem; }
+
+/* colour tag on the left edge of a panel, matching the floorplan block */
+.panel[class*="accent-"] { border-left-width: 6px; }
+.accent-cyan   { border-left-color: var(--cyan) !important; }
+.accent-amber  { border-left-color: var(--amber) !important; }
+.accent-green  { border-left-color: var(--green) !important; }
+.accent-violet { border-left-color: var(--violet) !important; }
+.accent-coral  { border-left-color: var(--coral) !important; }
+.accent-slate  { border-left-color: #5a6372 !important; }
+
+.meta { color: var(--muted); font-size: 0.95rem; }
+.panel ul { padding-left: 1.1rem; margin-bottom: 0; }
+.panel li + li { margin-top: 0.4rem; }
+
+/* tool chips */
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0; list-style: none; }
+.chips li {
+  margin: 0 !important;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+/* Fact list on the home page */
+.facts { list-style: none; padding: 0; margin: 0; }
+.facts li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
+.facts li:last-child { border-bottom: 0; }
+.facts span:first-child { color: var(--muted); }
+.facts span:last-child { text-align: right; }
+
+/* In-page jump menu (resume page) */
+.jump-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.jump-nav .btn { --bs-btn-padding-y: 0.45rem; --bs-btn-padding-x: 1rem; --bs-btn-font-size: 0.92rem; }
+
+/* ---------- Tables ---------- */
+.table {
+  --bs-table-bg: var(--surface);
+  --bs-table-color: var(--text);
+  --bs-table-border-color: var(--line);
+  --bs-table-striped-bg: var(--surface-2);
+  --bs-table-striped-color: var(--text);
+  --bs-table-hover-bg: #252a32;
+  --bs-table-hover-color: var(--text);
+  margin-bottom: 0;
+}
+.table thead th { color: var(--muted); font-weight: 600; border-bottom-width: 1px; }
+.table-wrap { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.table > :not(caption) > * > * { padding: 0.85rem 1rem; }
+caption { color: var(--muted); padding: 0.85rem 1rem; }
+
+/* ---------- Contact cards ---------- */
+.contact-card {
+  display: block;
+  height: 100%;
+  padding: 1.5rem;
+  border-radius: 16px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: filter 0.15s ease;
+}
+.contact-card:hover, .contact-card:focus-visible { color: var(--ink); filter: brightness(1.1); }
+.contact-card .bi { font-size: 1.6rem; }
+.contact-card strong { display: block; font-family: var(--font-display); font-size: 1.3rem; margin-top: 1.5rem; }
+.contact-card span { word-break: break-word; opacity: 0.8; }
+.bg-cyan { background: var(--cyan); }
+.bg-amber { background: var(--amber); }
+.bg-green { background: var(--green); }
+.bg-violet { background: var(--violet); }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted); font-size: 0.92rem; }
+.site-footer a { color: var(--muted); }
+.site-footer a:hover { color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

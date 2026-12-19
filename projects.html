@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Mio Huynh, computer engineering student at Villanova University: RTL design, verification and digital hardware projects." />
+        <meta name="author" content="Mio Huynh" />
+        <meta name="theme-color" content="#0e1013" />
+        <title>Projects | Mio Huynh</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap 5.3 + Bootstrap Icons (from CDN) -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+        <!-- My styles (colours, buttons, layout) -->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body class="d-flex flex-column">
+        <!-- Navigation (same on every page: edit all five if you add a page) -->
+        <nav class="navbar navbar-expand-lg sticky-top site-nav">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>Mio Huynh</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+                            <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main class="flex-grow-1">
+            <div class="container py-5">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5">
+                    <div>
+                        <h1 class="mb-2">Projects</h1>
+                        <p class="text-muted mb-0 measure">Digital design work from my internship and coursework. Colours match the blocks on the home page.</p>
+                    </div>
+                    <a class="btn btn-ghost" href="https://github.com/hytahie24" target="_blank" rel="noopener"><i class="bi bi-github me-2"></i>More on GitHub</a>
+                </div>
+
+                <!-- Summary table -->
+                <section class="mb-5" aria-labelledby="glance">
+                    <h2 id="glance" class="h3 mb-3">At a glance</h2>
+                    <div class="table-wrap">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead>
+                                    <tr><th scope="col">Project</th><th scope="col">Context</th><th scope="col">Tools</th><th scope="col">Date</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><a href="#axi">AXI4 subordinate write channel</a></td><td>Faraday internship</td><td>RTL, SpyGlass, LEC</td><td>Fall 2025</td></tr>
+                                    <tr><td><a href="#sram">Banked dual-port SRAM wrapper</a></td><td>Faraday internship</td><td>RTL, synthesis</td><td>Fall 2025</td></tr>
+                                    <tr><td><a href="#fp2int">Floating point to integer converter</a></td><td>Design project</td><td>Verilog, AMD Vivado</td><td>Aug 2025</td></tr>
+                                    <tr><td><a href="#booth">Radix-4 Booth multiplier</a></td><td>Design project</td><td>Verilog, AMD Vivado</td><td>Aug 2025</td></tr>
+                                    <tr><td><a href="#mips">Pipelined MIPS processor</a></td><td>Coursework</td><td>Quartus Prime</td><td>Nov 2024</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="row justify-content-center">
+                    <div class="col-xl-10">
+                        <article id="axi" class="panel accent-cyan">
+                            <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+                                <h2 class="h3 mb-0">AXI4 subordinate write channel</h2>
+                                <span class="meta">Faraday Technology &middot; Fall 2025</span>
+                            </div>
+                            <ul class="chips mb-3"><li>AXI4</li><li>RTL</li><li>SpyGlass</li><li>LEC</li></ul>
+                            <ul>
+                                <li>Designed the AW, W and B channels with a teammate, including address alignment and WRAP, FIXED and INCR burst types.</li>
+                                <li>Implemented protocol-compliant error responses.</li>
+                                <li>Verified with 10 AXI-compliant testcases; passed lint, synthesis and logical equivalence with full functional coverage.</li>
+                            </ul>
+                        </article>
+
+                        <article id="sram" class="panel accent-violet">
+                            <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+                                <h2 class="h3 mb-0">Banked dual-port SRAM and memory wrapper</h2>
+                                <span class="meta">Faraday Technology &middot; Fall 2025</span>
+                            </div>
+                            <ul class="chips mb-3"><li>Memory design</li><li>RTL</li></ul>
+                            <ul>
+                                <li>Supports byte-granular writes and read&ndash;modify&ndash;write.</li>
+                                <li>Write forwarding removes read-after-write hazards between ports.</li>
+                            </ul>
+                        </article>
+
+                        <article id="fp2int" class="panel accent-coral">
+                            <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+                                <h2 class="h3 mb-0">Floating point to integer converter</h2>
+                                <span class="meta">August 2025</span>
+                            </div>
+                            <ul class="chips mb-3"><li>Verilog</li><li>AMD Vivado</li><li>IEEE 754</li></ul>
+                            <ul>
+                                <li>Converts IEEE 754 single-precision numbers to 32-bit integers with correct rounding and edge-case handling.</li>
+                                <li>Testbenches cover NaN, overflow, underflow, denormals, infinity and zero, and check the special-condition flags.</li>
+                            </ul>
+                        </article>
+
+                        <article id="booth" class="panel accent-amber">
+                            <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+                                <h2 class="h3 mb-0">Radix-4 Booth multiplier</h2>
+                                <span class="meta">August 2025</span>
+                            </div>
+                            <ul class="chips mb-3"><li>Verilog</li><li>AMD Vivado</li><li>FSM</li></ul>
+                            <ul>
+                                <li>Pipelined 32-bit multiplier using the modified Booth algorithm, halving the number of partial products.</li>
+                                <li>Modular design: Booth encoder, FSM controller and arithmetic units, each verified in simulation.</li>
+                                <li>Merged the result and multiplier registers into one (2n+1)-bit register to save hardware.</li>
+                            </ul>
+                        </article>
+
+                        <article id="mips" class="panel accent-green">
+                            <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+                                <h2 class="h3 mb-0">Pipelined MIPS processor</h2>
+                                <span class="meta">November 2024</span>
+                            </div>
+                            <ul class="chips mb-3"><li>Quartus Prime</li><li>Computer architecture</li></ul>
+                            <ul>
+                                <li>Assembled a 32-bit pipelined MIPS processor by wiring the datapath and control components.</li>
+                                <li>Integrated the ALU, register file, memory and control logic, then checked the simulation waveforms for clean, hazard-free instruction flow.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <section class="section">
+                <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                    <h2 class="mb-0">Want to talk about any of these?</h2>
+                    <a class="btn btn-cyan btn-lg" href="contact.html">Get in touch</a>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+                <div>&copy; <span id="year">2026</span> Mio Huynh</div>
+                <div class="d-flex gap-3">
+                    <a href="mailto:hien.huynh.contact@gmail.com">Email</a>
+                    <a href="https://www.linkedin.com/in/hytahie24" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/hytahie24" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>

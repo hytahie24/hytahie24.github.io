@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Mio Huynh, computer engineering student at Villanova University: RTL design, verification and digital hardware projects." />
+        <meta name="author" content="Mio Huynh" />
+        <meta name="theme-color" content="#0e1013" />
+        <title>Resume | Mio Huynh</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap 5.3 + Bootstrap Icons (from CDN) -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+        <!-- My styles (colours, buttons, layout) -->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body class="d-flex flex-column">
+        <!-- Navigation (same on every page: edit all five if you add a page) -->
+        <nav class="navbar navbar-expand-lg sticky-top site-nav">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>Mio Huynh</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="resume.html">Resume</a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                            <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main class="flex-grow-1">
+            <div class="container py-5">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+                    <div>
+                        <h1 class="mb-2">Resume</h1>
+                        <p class="text-muted mb-0">The same content as my PDF resume, with a bit more room.</p>
+                    </div>
+                    <a class="btn btn-amber btn-lg" href="assets/Mio_Huynh_Resume.pdf" download><i class="bi bi-download me-2"></i>Download PDF</a>
+                </div>
+
+                <!-- Jump links: each href="#id" matches a section id below -->
+                <nav class="jump-nav mb-5" aria-label="Resume sections">
+                    <a class="btn btn-cyan" href="#experience">Experience</a>
+                    <a class="btn btn-violet" href="#research">Research</a>
+                    <a class="btn btn-green" href="#education">Education</a>
+                    <a class="btn btn-amber" href="#skills">Skills</a>
+                    <a class="btn btn-coral" href="#leadership">Leadership</a>
+                </nav>
+
+                <div class="row justify-content-center">
+                    <div class="col-xl-10">
+
+                        <section id="experience" class="mb-5">
+                            <h2 class="mb-4">Experience</h2>
+                            <article class="panel accent-cyan">
+                                <div class="d-flex flex-column flex-md-row justify-content-between gap-1 mb-3">
+                                    <div>
+                                        <h3 class="mb-1">RTL Design Engineer Intern</h3>
+                                        <div class="meta">Faraday Technology Vietnam &middot; Vietnam</div>
+                                    </div>
+                                    <div class="meta">Sep 2025 &ndash; Dec 2025</div>
+                                </div>
+                                <ul>
+                                    <li>Designed the AXI4 subordinate write channel RTL (AW/W/B) in a two-person team, with address alignment, WRAP/FIXED/INCR bursts and protocol-compliant error handling.</li>
+                                    <li>Built a banked dual-port SRAM and memory wrapper supporting byte-granular writes, read&ndash;modify&ndash;write and hazard-free write forwarding.</li>
+                                    <li>Verified the design with 10 AXI-compliant testcases, passing SpyGlass lint, synthesis and LEC with full functional coverage.</li>
+                                </ul>
+                            </article>
+                        </section>
+
+                        <section id="research" class="mb-5">
+                            <h2 class="mb-4">Research</h2>
+                            <article class="panel accent-violet">
+                                <div class="d-flex flex-column flex-md-row justify-content-between gap-1 mb-3">
+                                    <div>
+                                        <h3 class="mb-1">Interdisciplinary Materials REU Scholar</h3>
+                                        <div class="meta">University of Delaware, Center for Hybrid, Active &amp; Responsive Materials (UD CHARM) &middot; Newark, DE</div>
+                                    </div>
+                                    <div class="meta">Jun 2024 &ndash; Aug 2024</div>
+                                </div>
+                                <ul>
+                                    <li>Researched the degradation of GaSe grown by molecular beam epitaxy (MBE), mentored by Professor Matthew Doty; presented at the UD Summer 2024 Research Symposium.</li>
+                                    <li>Exfoliated and studied 160 GaSe samples, comparing PL spectra of MBE-grown and bulk flakes in Excel and OriginLab.</li>
+                                    <li>Measured 24-hour PL spectral degradation and ran PL surface mapping on 25 samples, building a working knowledge of GaSe optical properties and bandgap engineering.</li>
+                                </ul>
+                            </article>
+                            <article class="panel accent-violet">
+                                <div class="d-flex flex-column flex-md-row justify-content-between gap-1">
+                                    <div>
+                                        <h3 class="mb-1">Research Assistant</h3>
+                                        <div class="meta">Villanova 2D Materials Lab &middot; Villanova, PA</div>
+                                    </div>
+                                    <div class="meta">2023</div>
+                                </div>
+                            </article>
+                        </section>
+
+                        <section id="education" class="mb-5">
+                            <h2 class="mb-4">Education</h2>
+                            <article class="panel accent-green">
+                                <div class="d-flex flex-column flex-md-row justify-content-between gap-1 mb-3">
+                                    <div>
+                                        <h3 class="mb-1">B.S. in Computer Engineering</h3>
+                                        <div class="meta"><a href="https://www.villanova.edu" target="_blank" rel="noopener">Villanova University</a> &middot; Villanova, PA</div>
+                                    </div>
+                                    <div class="meta">Expected May 2027</div>
+                                </div>
+                                <p class="mb-3">GPA 3.83 / 4.00</p>
+                                <a class="btn btn-green" href="courses.html">See courses I've taken</a>
+                            </article>
+                        </section>
+
+                        <section id="skills" class="mb-5">
+                            <h2 class="mb-4">Skills</h2>
+                            <div class="panel accent-amber">
+                                <div class="row gy-4">
+                                    <div class="col-md-6">
+                                        <h3 class="h6 mb-2">Hardware design</h3>
+                                        <ul class="chips"><li>Verilog</li><li>SystemVerilog</li><li>VHDL</li><li>ASIC design</li><li>FPGA design</li></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h6 mb-2">EDA tools</h3>
+                                        <ul class="chips"><li>Cadence Xcelium</li><li>Synopsys Verdi</li><li>Intel Quartus</li><li>AMD Vivado</li><li>SpyGlass</li></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h6 mb-2">Programming</h3>
+                                        <ul class="chips"><li>C</li><li>C++</li><li>Python</li><li>MATLAB</li><li>Shell scripting</li><li>Unix/Linux</li></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h6 mb-2">Circuits &amp; lab</h3>
+                                        <ul class="chips"><li>LTspice</li><li>PSpice</li><li>LayoutEditor</li><li>OriginLab</li><li>Cleanroom equipment</li><li>2D materials</li></ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="leadership">
+                            <h2 class="mb-4">Leadership</h2>
+                            <article class="panel accent-coral">
+                                <h3 class="mb-1">Founder &amp; Project Leader</h3>
+                                <div class="meta mb-3">The Pass Project</div>
+                                <p class="mb-0">Started and lead a project on soft-skill development and vocational orientation for students.</p>
+                            </article>
+                        </section>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+                <div>&copy; <span id="year">2026</span> Mio Huynh</div>
+                <div class="d-flex gap-3">
+                    <a href="mailto:hien.huynh.contact@gmail.com">Email</a>
+                    <a href="https://www.linkedin.com/in/hytahie24" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/hytahie24" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>

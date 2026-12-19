@@ -1,0 +1,10 @@
+# Not part of the website
+_template_original/
+hw3.pdf
+assets/profile.png
+assets/favicon.ico
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
